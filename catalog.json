@@ -82402,10 +82402,10 @@
     "teamId": "team-007421f0cdaa",
     "platform": "NES",
     "baseEdition": null,
-    "patchVersion": "v1.2",
-    "version": "v1.2",
+    "patchVersion": "v1.3",
+    "version": "v1.3",
     "date": "2026-11-03",
-    "sourceUpdatedAt": "2026-11-03",
+    "sourceUpdatedAt": "2026-11-28",
     "status": "TESTED",
     "description": "เกมส์ : Doraemon - Giga Zombie no Gyakushuu เครื่อง : Famicom ชื่อเกมส์ไทยๆ : โดราเอมอน - การแก้แค้นของกีก้าซอมบี้",
     "genre": "แอ็กชัน / ตะลุยด่าน",
@@ -82432,13 +82432,15 @@
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-11-03",
-      "rawValue": "2026-11-03",
+      "value": "2026-11-28",
+      "rawValue": "2026-11-28 11:14:50",
       "precision": "day",
-      "source": "https://retro-trans.h2y.workers.dev/games/doraemon-giga-zombie-no-gyakushuu",
+      "source": "https://retro-trans.h2y.workers.dev/api/games",
       "uploadDateVerified": false,
-      "checkedAt": "2026-11-05T10:15:00+07:00",
-      "evidence": "evidence/2026-11-05/discover-games-and-verify-provenance.json"
+      "checkedAt": "2026-11-28T20:22:01.986485+00:00",
+      "evidence": ".sync/report.json",
+      "field": "updated_at",
+      "sourceVersion": "v1.3"
     },
     "cover": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793587935064-f73853f4-doragiga_h2y_cover.png",
     "coverSource": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793587935064-f73853f4-doragiga_h2y_cover.png",
@@ -82455,7 +82457,7 @@
       "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793587935064-f73853f4-doragiga_h2y_cover.png"
     ],
     "patchCategory": "fix_update",
-    "patchChanges": "เกมส์ : Doraemon - Giga Zombie no Gyakushuu เครื่อง : Famicom ชื่อเกมส์ไทยๆ : โดราเอมอน - การแก้แค้น",
+    "patchChanges": "เกมส์ : Doraemon - Giga Zombie no Gyakushuu เครื่อง : Famicom ชื่อเกมส์ไทยๆ : โดราเอมอน - การแก้แค้นขอ...",
     "sourceKey": "doraemon-giga-zombie-no-gyakushuu"
   },
   {
