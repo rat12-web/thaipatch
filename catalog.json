@@ -29852,8 +29852,8 @@
     "canonicalGameId": "final-fantasy-iv",
     "platform": "PSP",
     "baseEdition": "",
-    "patchVersion": "1.2",
-    "version": "1.2",
+    "patchVersion": "1.3",
+    "version": "1.3",
     "date": "2026-10-12",
     "status": "released",
     "description": "Final Fantasy IV: The Complete Collection รายละเอียดแปล - เนื้อเรื่องและบทสนทนา FFIV, Interlude และ The After Years ตามรายการที่แปลแล้ว - บทพูดและข้อความการต่อส",
@@ -29895,18 +29895,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-10-12T02:18:40.391Z",
+    "sourceUpdatedAt": "2026-12-01T11:56:46.667Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-10-12T02:18:40.391Z",
+      "value": "2026-12-01T11:56:46.667Z",
       "precision": "timestamp",
-      "rawValue": "2026-10-12T02:18:40.391Z",
+      "rawValue": "2026-12-01T11:56:46.667Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.508349Z",
-      "sourceVersion": "1.2",
+      "checkedAt": "2026-12-02T03:08:11.260899+00:00",
+      "sourceVersion": "1.3",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -29919,7 +29919,7 @@
     ],
     "playTimeHours": 38,
     "patchCategory": "fix_update",
-    "patchChanges": "Final Fantasy IV: The Complete Collection รายละเอียดแปล - เนื้อเรื่องและบทสนทนา FFIV, Interlude และ The After Ye...",
+    "patchChanges": "Final Fantasy IV: The Complete Collection รายละเอียดแปล - เนื้อเรื่องและบทสนทนา FFIV, Interlude และ Th...",
     "sourceKey": "final-fantasy-iv"
   },
   {
@@ -37420,8 +37420,8 @@
     "canonicalGameId": "bahamut-lagoon",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-09",
     "status": "released",
     "description": "เกมวางแผนการรบและเลี้ยงมังกรจาก Square ฉบับภาษาไทยโดย นอนแปล - TH Ver1.3 ถ้ากรณีเปิด Cheat เล่นจะทำให้บ้างด่านมีปัญหา แนะนำให้ปิดนะครับ ที่แก้ไข - Font เพี้ยนช่",
@@ -37463,18 +37463,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-09T01:37:03.000Z",
+    "sourceUpdatedAt": "2026-12-01T10:24:13.044Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-09T01:37:03.000Z",
+      "value": "2026-12-01T10:24:13.044Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-09T01:37:03.000Z",
+      "rawValue": "2026-12-01T10:24:13.044Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.511251Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-02T03:08:11.260899+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -37486,8 +37486,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "เกมวางแผนการรบและเลี้ยงมังกรจาก Square ฉบับภาษาไทยโดย นอนแปล - TH Ver1.3 ถ้ากรณีเปิด Cheat เล่นจะทำให้บ้างด่านมีปัญ",
+    "patchCategory": "fix_update",
+    "patchChanges": "Bahamut Lagoon V2.0 โดย นอนแปล เลือก Version ไทย หรือ Version ไทย-Eng Version ไทย: เนื้อเรื่อง เมนู แล...",
     "sourceKey": "bahamut-lagoon"
   },
   {
