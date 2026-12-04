@@ -20994,8 +20994,8 @@
     "canonicalGameId": "mujintou-monogatari",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "1.2",
+    "version": "1.2",
     "date": "2026-10-23",
     "status": "released",
     "description": "ภาษาไทย V1.0 เดโม — Super Famicom ญี่ปุ่น แปลเนื้อเรื่องที่ระบุขอบเขตได้ 5,912 รายการ และ UI 415 รายการ พร้อมฟอนต์ไทย ข้อความกราฟิก/ตัวเลือกที่ตรวจแล้ว และเครดิ",
@@ -21037,18 +21037,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-10-23T07:49:10.498Z",
+    "sourceUpdatedAt": "2026-12-04T10:24:59.163Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-10-23T07:49:10.498Z",
+      "value": "2026-12-04T10:24:59.163Z",
       "precision": "timestamp",
-      "rawValue": "2026-10-23T07:49:10.498Z",
+      "rawValue": "2026-12-04T10:24:59.163Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.506256Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-04T21:01:26.858213+00:00",
+      "sourceVersion": "1.2",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -21060,8 +21060,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "ภาษาไทย V1.0 เดโม — Super Famicom ญี่ปุ่น แปลเนื้อเรื่องที่ระบุขอบเขตได้ 5,912 รายการ และ UI 415 รายการ พร้อมฟอนต์ไ",
+    "patchCategory": "fix_update",
+    "patchChanges": "ภาษาไทย V1.2 — Super Famicom ญี่ปุ่น เปลี่ยนข้อความหน้าไตเติลเป็น กด START และตรวจโหลดเซฟเดิม เพิ่มหน้...",
     "sourceKey": "mujintou-monogatari"
   },
   {
@@ -36732,8 +36732,8 @@
     "canonicalGameId": "golden-sun",
     "platform": "GBA",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-20",
     "status": "released",
     "description": "เกม RPG ระดับตำนานจาก Camelot ฉบับภาษาไทยโดย นอนแปล เน้นเนื้อเรื่องและบทสนทนา V1.1 ✅ แก้ไขคำแปลแปลกๆ ที่หลุดจาก google ตอนเทส",
@@ -36775,18 +36775,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-20T06:01:08.000Z",
+    "sourceUpdatedAt": "2026-12-04T10:28:48.053Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-20T06:01:08.000Z",
+      "value": "2026-12-04T10:28:48.053Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-20T06:01:08.000Z",
+      "rawValue": "2026-12-04T10:28:48.053Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-04T21:01:26.858213+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -36799,7 +36799,7 @@
     ],
     "playTimeHours": 38,
     "patchCategory": "fix_update",
-    "patchChanges": "เกม RPG ระดับตำนานจาก Camelot ฉบับภาษาไทยโดย นอนแปล เน้นเนื้อเรื่องและบทสนทนา V1.1 แก้ไขคำแปลแปลกๆ ที่หลุดจาก go...",
+    "patchChanges": "Golden Sun V2.0 — แปลไทยโดย นอนแปล ปรับคำแปลและขัดเกลาบทสนทนาใหม่ให้เข้ากับบริบทของเกม เลือกได้ 2 เวอร...",
     "sourceKey": "golden-sun"
   },
   {
