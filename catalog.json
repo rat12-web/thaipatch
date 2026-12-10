@@ -7196,8 +7196,8 @@
     "teamId": "team-007421f0cdaa",
     "platform": "NES",
     "baseEdition": null,
-    "patchVersion": "v2.1",
-    "version": "v2.1",
+    "patchVersion": "v2.3a",
+    "version": "v2.3a",
     "date": "2026-10-11",
     "status": "พร้อมแพตช์",
     "description": "หน้าแพตช์ต้นทางของ Happy2you.net; เลือกไฟล์เกมต้นฉบับภายในเว็บไซต์เจ้าของผลงาน",
@@ -7250,18 +7250,18 @@
     ],
     "coverLabel": "",
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-11-10",
+    "sourceUpdatedAt": "2026-12-10",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-11-10",
-      "rawValue": "2026-11-10 01:21:43",
+      "value": "2026-12-10",
+      "rawValue": "2026-12-10 05:33:08",
       "precision": "day",
       "source": "https://retro-trans.h2y.workers.dev/api/games",
       "field": "updated_at",
       "uploadDateVerified": false,
-      "sourceVersion": "v2.1",
-      "checkedAt": "2026-11-10T07:31:51.003402+00:00",
+      "sourceVersion": "v2.3a",
+      "checkedAt": "2026-12-10T23:11:20.346564+00:00",
       "evidence": ".sync/report.json"
     },
     "playTimeHours": 25,
@@ -35915,17 +35915,17 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-09-02T01:45:00.000Z",
+    "sourceUpdatedAt": "2026-12-10T09:17:44.000Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-02T01:45:00.000Z",
+      "value": "2026-12-10T09:17:44.000Z",
       "precision": "timestamp",
-      "rawValue": "2026-09-02T01:45:00.000Z",
+      "rawValue": "2026-12-10T09:17:44.000Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
+      "checkedAt": "2026-12-10T23:11:20.346564+00:00",
       "sourceVersion": "1.0",
       "uploadDateVerified": false
     },
@@ -35938,8 +35938,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "partial_beta",
-    "patchChanges": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006 ภาษาไทยโดย รายละเอียดการ์ด ป๊อปอัปในสนาม เมนูบางส่วน",
+    "patchCategory": "full_release",
+    "patchChanges": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006 (GBA) - คำอธิบายและเอฟเฟกต์การ์ด โดยคงช...",
     "sourceKey": "yugioh-ultimate-masters-2006"
   },
   {
@@ -83558,10 +83558,10 @@
     "teamId": "team-007421f0cdaa",
     "platform": "NES",
     "baseEdition": null,
-    "patchVersion": "v1.0",
-    "version": "v1.0",
+    "patchVersion": "v2.0",
+    "version": "v2.0",
     "date": "2026-09-22",
-    "sourceUpdatedAt": "2026-09-22",
+    "sourceUpdatedAt": "2026-12-10",
     "status": "TESTED",
     "description": "Mighty Final Fight เป็นเกมต่อสู้ แบบ Beat 'em up ปี 1993 ที่พัฒนาและจัดจำหน่ายโดย Capcom   แปลบทสนทนา เนื้อเรื่อง ฉากต่อสู้ ชื่อตัวละคร",
     "genre": "แอ็กชัน / ตะลุยด่าน",
@@ -83588,13 +83588,15 @@
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-22",
-      "rawValue": "2026-09-22",
+      "value": "2026-12-10",
+      "rawValue": "2026-12-10 04:25:59",
       "precision": "day",
-      "source": "https://retro-trans.h2y.workers.dev/games/mighty-final-fight",
+      "source": "https://retro-trans.h2y.workers.dev/api/games",
       "uploadDateVerified": false,
-      "checkedAt": "2026-11-05T10:15:00+07:00",
-      "evidence": "evidence/2026-11-05/discover-games-and-verify-provenance.json"
+      "checkedAt": "2026-12-10T23:11:20.346564+00:00",
+      "evidence": ".sync/report.json",
+      "field": "updated_at",
+      "sourceVersion": "v2.0"
     },
     "cover": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1789987908869-ac6ffa91-57713.jpg",
     "coverSource": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1789987908869-ac6ffa91-57713.jpg",
@@ -83610,8 +83612,8 @@
     "coverAlternatives": [
       "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1789987908869-ac6ffa91-57713.jpg"
     ],
-    "patchCategory": "full_release",
-    "patchChanges": "Mighty Final Fight เป็นเกมต่อสู้ แบบ Beat 'em up ปี 1993 ที่พัฒนาและจัดจำหน่ายโดย Capcom   แปลบทสนทน",
+    "patchCategory": "fix_update",
+    "patchChanges": "เกมส์ : Mighty Final Fight เครื่อง : Famicom ชื่อเกมส์ไทยๆ : ไมตี้ ไฟนอล ไฟท์ เกมแนวแอ็กชันเดินหน้าลุย...",
     "sourceKey": "mighty-final-fight"
   },
   {
