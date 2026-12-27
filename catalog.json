@@ -37592,8 +37592,8 @@
     "canonicalGameId": "langrisser-i-ii",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-09",
     "status": "released",
     "description": "เกมวางแผนกลยุทธ์แฟนตาซีฉบับภาษาไทยโดย นอนแปล เน้นคำแปลเนื้อเรื่องและบทสนทนา",
@@ -37635,18 +37635,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-09T08:53:45.000Z",
+    "sourceUpdatedAt": "2026-12-27T03:04:42.559Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-09T08:53:45.000Z",
+      "value": "2026-12-27T03:04:42.559Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-09T08:53:45.000Z",
+      "rawValue": "2026-12-27T03:04:42.559Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.511251Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-27T06:04:47.315379+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -37658,8 +37658,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "เกมวางแผนกลยุทธ์แฟนตาซีฉบับภาษาไทยโดย นอนแปล เน้นคำแปลเนื้อเรื่องและบทสนทนา",
+    "patchCategory": "fix_update",
+    "patchChanges": "Der Langrisser (SNES) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - เนื้อเรื่องและบทสนทนา - ตัวเลือกคำ...",
     "sourceKey": "langrisser-i-ii"
   },
   {
@@ -37850,8 +37850,8 @@
     "canonicalGameId": "the-legend-of-zelda-a-link-to-the-past",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-11",
     "status": "released",
     "description": "การผจญภัยระดับตำนานของ Link ฉบับภาษาไทยโดย นอนแปล รองรับเฉพาะ ROM USA พร้อมตัวเลือกสีผมต้นฉบับหรือผมสีทอง",
@@ -37893,18 +37893,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-11T16:54:44.000Z",
+    "sourceUpdatedAt": "2026-12-27T05:03:49Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-11T16:54:44.000Z",
+      "value": "2026-12-27T05:03:49Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-11T16:54:44.000Z",
+      "rawValue": "2026-12-27T05:03:49Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.511251Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-27T06:04:47.315379+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -37916,8 +37916,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "การผจญภัยระดับตำนานของ Link ฉบับภาษาไทยโดย นอนแปล รองรับเฉพาะ ROM USA พร้อมตัวเลือกสีผมต้นฉบับหรือผมสีทอง",
+    "patchCategory": "fix_update",
+    "patchChanges": "The Legend of Zelda: A Link to the Past (SNES) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - บทเปิดเรื...",
     "sourceKey": "the-legend-of-zelda-a-link-to-the-past"
   },
   {
