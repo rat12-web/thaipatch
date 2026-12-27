@@ -35958,8 +35958,8 @@
     "canonicalGameId": "kenyuu-densetsu-yaiba",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-23",
     "status": "released",
     "description": "Kenyuu Densetsu Yaiba ฉบับภาษาไทยโดย Nonplae เน้นเนื้อเรื่องและบทสนทนา รองรับ ROM ญี่ปุ่น ✅เทสเล่นจบ เข้าใจแน่นอน ✅แปลเนื้อเรื่อง 95% มีหลุดญี่ปุ่นบ้าง  ❎ไม่ได้",
@@ -36001,18 +36001,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-23T03:28:24.000Z",
+    "sourceUpdatedAt": "2026-12-27T10:18:09.225Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-23T03:28:24.000Z",
+      "value": "2026-12-27T10:18:09.225Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-23T03:28:24.000Z",
+      "rawValue": "2026-12-27T10:18:09.225Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-27T13:41:53.869311+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -36024,8 +36024,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "Kenyuu Densetsu Yaiba ฉบับภาษาไทยโดย Nonplae เน้นเนื้อเรื่องและบทสนทนา รองรับ ROM ญี่ปุ่น เทสเล่นจบ เข้าใจแน่นอน...",
+    "patchCategory": "fix_update",
+    "patchChanges": "Kenyuu Densetsu Yaiba (SNES) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - บทนำ เนื้อเรื่อง และบทสนทนา...",
     "sourceKey": "kenyuu-densetsu-yaiba"
   },
   {
@@ -36818,8 +36818,8 @@
     "canonicalGameId": "golden-sun-the-lost-age",
     "platform": "GBA",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-08-20",
     "status": "released",
     "description": "ภาคต่อของ Golden Sun ฉบับภาษาไทยโดย นอนแปล เน้นเนื้อเรื่องและบทสนทนา",
@@ -36861,18 +36861,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-08-20T08:59:51.000Z",
+    "sourceUpdatedAt": "2026-12-27T09:02:45.448Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-08-20T08:59:51.000Z",
+      "value": "2026-12-27T09:02:45.448Z",
       "precision": "timestamp",
-      "rawValue": "2026-08-20T08:59:51.000Z",
+      "rawValue": "2026-12-27T09:02:45.448Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-27T13:41:53.869311+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -36884,8 +36884,8 @@
       }
     ],
     "playTimeHours": 38,
-    "patchCategory": "full_release",
-    "patchChanges": "ภาคต่อของ Golden Sun ฉบับภาษาไทยโดย นอนแปล เน้นเนื้อเรื่องและบทสนทนา",
+    "patchCategory": "fix_update",
+    "patchChanges": "Golden Sun: The Lost Age (GBA) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - แปลเนื้อเรื่องและบทสนทนาใ...",
     "sourceKey": "golden-sun-the-lost-age"
   },
   {
@@ -54268,8 +54268,8 @@
     "teamId": "team-c54df0a28c1d",
     "platform": "PS1",
     "baseEdition": "Bakusou Kyoudai Let's & Go!! Eternal Wings (Japan) (Track 1).bin (474,381,936 ไบต์ · ตรง redump)",
-    "patchVersion": "V1.1",
-    "version": "V1.1",
+    "patchVersion": "V2.0",
+    "version": "V2.0",
     "date": "2026-10-18",
     "status": "COMPLETE",
     "description": "เกมแข่งมินิโฟร์วีลจากการ์ตูนเลทส์แอนด์โก แต่งรถเองทีละชิ้นแล้วลงแข่ง",
@@ -54330,23 +54330,23 @@
     ],
     "coverLabel": "",
     "sourceUploadedAt": "2026-10-18",
-    "sourceUpdatedAt": "2026-12-13",
+    "sourceUpdatedAt": "2026-12-27",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-12-13",
+      "value": "2026-12-27",
       "precision": "day",
-      "rawValue": "2026-12-13",
+      "rawValue": "2026-12-27",
       "source": "https://memorycardth.com/dl/_patch/site.json",
       "field": "patch_updated",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-12-13T04:43:03.970906+00:00",
-      "sourceVersion": "V1.1",
+      "checkedAt": "2026-12-27T13:41:53.869311+00:00",
+      "sourceVersion": "V2.0",
       "artifactReference": "/dl/PS1/Tamiya_EW/Tamiya_EW_Thai.zip",
       "uploadDateVerified": false
     },
     "playTimeHours": 25,
-    "patchChanges": "V1.1 (13 ธ.ค.) คำอธิบายพาร์ทหมวดอื่น ๆ ในจอตั้งค่ามาชีน (8 ชิ้น) ที่เคยขึ้นตัวอักษรมั่ว อ่านเป็นไทยได้...",
+    "patchChanges": "V2.0 (27 ธ.ค.) ทำใหม่ทั้งเกม บทพูดแปลใหม่ 5,202 กล่อง · มีซับฉากเสียงพากย์ · ตั้งชื่อเป็นภาษาไทยได้ ·...",
     "patchCategory": "fix_update"
   },
   {
