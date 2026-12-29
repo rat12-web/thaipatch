@@ -36216,8 +36216,8 @@
     "canonicalGameId": "super-robot-taisen-original-generation-2",
     "platform": "GBA",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-09-01",
     "status": "released",
     "description": "Super Robot Taisen: Original Generation 2 ฉบับภาษาไทยโดย Nonplae เน้นเฉพาะเนื้อเรื่อง",
@@ -36259,18 +36259,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-09-01T11:54:51.000Z",
+    "sourceUpdatedAt": "2026-12-29T07:39:32.059Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-01T11:54:51.000Z",
+      "value": "2026-12-29T07:39:32.059Z",
       "precision": "timestamp",
-      "rawValue": "2026-09-01T11:54:51.000Z",
+      "rawValue": "2026-12-29T07:39:32.059Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-29T20:13:38.355750+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -36282,8 +36282,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "Super Robot Taisen: Original Generation 2 ฉบับภาษาไทยโดย Nonplae เน้นเฉพาะเนื้อเรื่อง",
+    "patchCategory": "fix_update",
+    "patchChanges": "Super Robot Taisen: Original Generation 2 (GBA) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - บทเกริ่น...",
     "sourceKey": "super-robot-taisen-original-generation-2"
   },
   {
@@ -38022,8 +38022,8 @@
     "canonicalGameId": "lufia-2-rise-of-the-sinistrals",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-09-04",
     "status": "released",
     "description": "Lufia II: Rise of the Sinistrals ฉบับภาษาไทยโดย Nonplae แปลเนื้อเรื่องและบทสนทนาครบ พร้อมฟอนต์ไทยและระบบข้อความสำหรับ ROM ที่ขยายพื้นที่ รองรับเฉพาะ ROM USA ต้น",
@@ -38065,18 +38065,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-09-04T04:09:21.946Z",
+    "sourceUpdatedAt": "2026-12-29T14:31:13.829Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-04T04:09:21.946Z",
+      "value": "2026-12-29T14:31:13.829Z",
       "precision": "timestamp",
-      "rawValue": "2026-09-04T04:09:21.946Z",
+      "rawValue": "2026-12-29T14:31:13.829Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.511251Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-29T20:13:38.355750+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -38088,8 +38088,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "Lufia II: Rise of the Sinistrals ฉบับภาษาไทยโดย Nonplae แปลเนื้อเรื่องและบทสนทนาครบ พร้อมฟอนต์ไทยและระบบข้อความสำหร",
+    "patchCategory": "fix_update",
+    "patchChanges": "Lufia II: Rise of the Sinistrals (SNES) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - เนื้อเรื่องและบท...",
     "sourceKey": "lufia-2-rise-of-the-sinistrals"
   },
   {
