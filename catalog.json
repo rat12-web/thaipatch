@@ -28906,8 +28906,8 @@
     "canonicalGameId": "super-robot-taisen-d",
     "platform": "GBA",
     "baseEdition": "",
-    "patchVersion": "1.1",
-    "version": "1.1",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-10-06",
     "status": "released",
     "description": "Super Robot Taisen D ภาษาไทย อัปเดต Version 1.1 - แปลคำอธิบายค่าสถานะมุมซ้ายล่างเป็นภาษาไทย - จัดข้อความให้อยู่ในกรอบ และแก้ตัวอักษร Aim ที่แสดงผิด - คงชื่อค่าส",
@@ -28949,18 +28949,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-10-06T00:30:04.472Z",
+    "sourceUpdatedAt": "2026-12-30T15:59:23.269Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-10-06T00:30:04.472Z",
+      "value": "2026-12-30T15:59:23.269Z",
       "precision": "timestamp",
-      "rawValue": "2026-10-06T00:30:04.472Z",
+      "rawValue": "2026-12-30T15:59:23.269Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.508349Z",
-      "sourceVersion": "1.1",
+      "checkedAt": "2026-12-30T19:45:15.754473+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -28973,7 +28973,7 @@
     ],
     "playTimeHours": 15,
     "patchCategory": "fix_update",
-    "patchChanges": "Super Robot Taisen D ภาษาไทย อัปเดต Version 1.1 - แปลคำอธิบายค่าสถานะมุมซ้ายล่างเป็นภาษาไทย - จัดข้อความให้อยู่ใ...",
+    "patchChanges": "Super Robot Taisen D (GBA) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - เนื้อเรื่องและบทสนทนาในฉากต่อ...",
     "sourceKey": "super-robot-taisen-d"
   },
   {
@@ -35356,8 +35356,8 @@
     "canonicalGameId": "metal-gear-solid",
     "platform": "GBC",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-09-07",
     "status": "released",
     "description": "Metal Gear Solid ฉบับภาษาไทยโดย Nonplae ✅เนื้อหา ✅รายละเอียดอาวุธ",
@@ -35399,18 +35399,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-09-07T11:20:51.703Z",
+    "sourceUpdatedAt": "2026-12-30T08:23:01.885Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-07T11:20:51.703Z",
+      "value": "2026-12-30T08:23:01.885Z",
       "precision": "timestamp",
-      "rawValue": "2026-09-07T11:20:51.703Z",
+      "rawValue": "2026-12-30T08:23:01.885Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-30T19:45:15.754473+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -35422,8 +35422,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "Metal Gear Solid ฉบับภาษาไทยโดย Nonplae เนื้อหา รายละเอียดอาวุธ",
+    "patchCategory": "fix_update",
+    "patchChanges": "Metal Gear Solid (GBC) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปลและปรับปรุง - ขัดเกลาบทสนทนาเนื้อเรื...",
     "sourceKey": "metal-gear-solid"
   },
   {
@@ -82989,10 +82989,10 @@
     "teamId": "team-007421f0cdaa",
     "platform": "GB",
     "baseEdition": null,
-    "patchVersion": "v1.0",
-    "version": "v1.0",
+    "patchVersion": "v1.1",
+    "version": "v1.1",
     "date": "2026-10-27",
-    "sourceUpdatedAt": "2026-10-27",
+    "sourceUpdatedAt": "2026-12-30",
     "status": "TESTED",
     "description": "เกมส์ : Rolan's Curse II เครื่อง : Gameboy ชื่อเกมส์ไทยๆ : คำสาปของโรลัน 2",
     "genre": "แอ็กชัน / ตะลุยด่าน",
@@ -83019,13 +83019,15 @@
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-10-27",
-      "rawValue": "2026-10-27",
+      "value": "2026-12-30",
+      "rawValue": "2026-12-30 15:18:37",
       "precision": "day",
-      "source": "https://retro-trans.h2y.workers.dev/games/rolan-s-curse-ii",
+      "source": "https://retro-trans.h2y.workers.dev/api/games",
       "uploadDateVerified": false,
-      "checkedAt": "2026-11-05T10:15:00+07:00",
-      "evidence": "evidence/2026-11-05/discover-games-and-verify-provenance.json"
+      "checkedAt": "2026-12-30T19:45:15.754473+00:00",
+      "evidence": ".sync/report.json",
+      "field": "updated_at",
+      "sourceVersion": "v1.1"
     },
     "cover": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793106969970-74f7d2ff-rolan_c2_h2y_cover.png",
     "coverSource": "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793106969970-74f7d2ff-rolan_c2_h2y_cover.png",
@@ -83041,8 +83043,8 @@
     "coverAlternatives": [
       "https://retro-trans.h2y.workers.dev/api/files/images/new-game/1793106969970-74f7d2ff-rolan_c2_h2y_cover.png"
     ],
-    "patchCategory": "full_release",
-    "patchChanges": "เกมส์ : Rolan's Curse II เครื่อง : Gameboy ชื่อเกมส์ไทยๆ : คำสาปของโรลัน 2",
+    "patchCategory": "fix_update",
+    "patchChanges": "เกมส์ : Rolan's Curse II เครื่อง : Gameboy ชื่อเกมส์ไทยๆ : คำสาปของโรลัน 2 เวอร์ชั่น : Release V1.0 เก...",
     "sourceKey": "rolan-s-curse-ii"
   },
   {
