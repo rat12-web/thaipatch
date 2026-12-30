@@ -19618,8 +19618,8 @@
     "canonicalGameId": "romancing-saga-sfc",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.1",
-    "version": "1.1",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-10-26",
     "status": "released",
     "description": "Romancing Sa-Ga ภาษาไทย V1.1  SNES / Super Famicom",
@@ -19661,18 +19661,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-10-26T03:41:13.603Z",
+    "sourceUpdatedAt": "2026-12-30T06:42:57.449Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-10-26T03:41:13.603Z",
+      "value": "2026-12-30T06:42:57.449Z",
       "precision": "timestamp",
-      "rawValue": "2026-10-26T03:41:13.603Z",
+      "rawValue": "2026-12-30T06:42:57.449Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.506256Z",
-      "sourceVersion": "1.1",
+      "checkedAt": "2026-12-30T06:53:23.308337+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -19685,7 +19685,7 @@
     ],
     "playTimeHours": 15,
     "patchCategory": "fix_update",
-    "patchChanges": "Romancing Sa-Ga ภาษาไทย V1.1  SNES / Super Famicom",
+    "patchChanges": "Romancing Sa-Ga (SNES / Super Famicom) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - เนื้อเรื่อง บทสนท...",
     "sourceKey": "romancing-saga-sfc"
   },
   {
@@ -34324,8 +34324,8 @@
     "canonicalGameId": "romancing-saga-3",
     "platform": "SNES",
     "baseEdition": "",
-    "patchVersion": "1.0",
-    "version": "1.0",
+    "patchVersion": "2.0",
+    "version": "2.0",
     "date": "2026-09-21",
     "status": "released",
     "description": "Romancing SaGa 3 ภาษาไทยโดย Nonplae",
@@ -34367,18 +34367,18 @@
       "rightsEvidence": null
     },
     "sourceUploadedAt": null,
-    "sourceUpdatedAt": "2026-09-21T11:52:02.546Z",
+    "sourceUpdatedAt": "2026-12-30T01:50:07.730Z",
     "sourceDateAudit": {
       "state": "verified_source_reported",
       "kind": "patch_updated",
-      "value": "2026-09-21T11:52:02.546Z",
+      "value": "2026-12-30T01:50:07.730Z",
       "precision": "timestamp",
-      "rawValue": "2026-09-21T11:52:02.546Z",
+      "rawValue": "2026-12-30T01:50:07.730Z",
       "source": "https://www.nonplae.com/api/patch-games",
       "field": "patchUpdatedAt",
       "evidence": ".sync/report.json",
-      "checkedAt": "2026-10-30T09:56:23.510253Z",
-      "sourceVersion": "1.0",
+      "checkedAt": "2026-12-30T06:53:23.308337+00:00",
+      "sourceVersion": "2.0",
       "uploadDateVerified": false
     },
     "coverAlternatives": [
@@ -34390,8 +34390,8 @@
       }
     ],
     "playTimeHours": 15,
-    "patchCategory": "full_release",
-    "patchChanges": "Romancing SaGa 3 ภาษาไทยโดย Nonplae",
+    "patchCategory": "fix_update",
+    "patchChanges": "Romancing SaGa 3 (SNES) ภาษาไทย V2.0 แปลโดย นอนแปล รายละเอียดการแปล - เนื้อเรื่อง บทสนทนา และตัวเลือกใ...",
     "sourceKey": "romancing-saga-3"
   },
   {
